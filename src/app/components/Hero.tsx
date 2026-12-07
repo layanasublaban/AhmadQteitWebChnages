@@ -10,7 +10,15 @@ export function Hero() {
   const copy = useRef<HTMLDivElement>(null);
   const [go, setGo] = useState(false);
   const [tags, setTags] = useState({ t0: false, t1: false, t2: false });
-  const [narrow] = useState(() => typeof window !== 'undefined' && window.innerWidth < 900);
+  const [narrow, setNarrow] = useState(
+    () => typeof window !== 'undefined' && window.matchMedia('(max-width:900px)').matches,
+  );
+  useEffect(() => {
+    const mq = window.matchMedia('(max-width:900px)');
+    const on = () => setNarrow(mq.matches);
+    mq.addEventListener('change', on);
+    return () => mq.removeEventListener('change', on);
+  }, []);
 
   // entrance sequence: hero, then tags one by one
   useEffect(() => {
@@ -78,10 +86,6 @@ export function Hero() {
           <img src={heroAhmad} alt="Ahmad Qteit smiling, in a beige blazer and light blue shirt" />
         </div>
       </div>
-      <p className="hcap" aria-label="Price is the noise. Flow is the signal.">
-        <span className="c1">Price is the noise.</span>
-        <span className="c2">Flow is the signal.</span>
-      </p>
     </section>
   );
 }

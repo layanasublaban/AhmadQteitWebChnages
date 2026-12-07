@@ -49,7 +49,8 @@ export function CandleChart({ narrow }: { narrow: boolean }) {
     <svg
       id="dsvg"
       viewBox={`0 0 ${W} 860`}
-      preserveAspectRatio={narrow ? 'xMaxYMax slice' : 'xMidYMax slice'}
+      preserveAspectRatio={narrow ? 'none' : 'xMidYMax slice'}
+      className={narrow ? 'fit' : undefined}
     >
       <g>
         {[0, 1, 2, 3, 4, 5].map((k) => (

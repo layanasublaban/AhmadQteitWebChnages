@@ -8,7 +8,7 @@ export function Footer() {
     <div className="fgrid">
       <img src={logoFull} alt="Ahmad Qteit" />
       <nav className="fl" aria-label="Footer">
-        <a href="#both">Both</a><a href="#method">Method</a><a href="#story">Story</a><a href="#results">Results</a><a href="#apply">Book</a>
+        <a href="#method">Method</a><a href="#story">Story</a><a href="#results">Results</a><a href="#community">Community</a><a href="#apply">Book</a>
         <a href="https://instagram.com/[HANDLE]">Instagram</a><a href="https://youtube.com/@[HANDLE]">YouTube</a>
       </nav>
     </div>

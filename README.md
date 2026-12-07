@@ -15,14 +15,14 @@ npm run build    # type-check + production build into dist/
 ```
 index.html                     fonts (Playfair Display + Poppins), root
 src/main.tsx                   entry
-src/app/App.tsx                page order: Nav, Hero, Ticker, Both, Method, Story, Results, Apply, Footer
+src/app/App.tsx                page order: Nav, Hero, Ticker, Flow, Story, Results, Community, Apply, Footer
 src/app/components/
   Nav.tsx                      scroll progress bar + sticky header
   Hero.tsx, CandleChart.tsx    order-flow terminal hero (candles, zones, order tags, photo)
   Ticker.tsx                   scrolling bar: Observe / Diagnose / Decide, Medicine, Order flow ...
-  Both.tsx                     Medicine + Enterprise
-  Method.tsx                   Observe / Diagnose / Decide + chart screenshots
-  Story.tsx                    timeline
+  Flow.tsx                     order flow, options flow, together, Go beyond the naked chart
+  Story.tsx                    timeline (3 years: 2 naked chart, 1 order flow)
+  Community.tsx                community built with Communate
   Results.tsx                  net profit, trade outcomes, win rate, expectancy, drawdown, client cards
   Apply.tsx                    3-step booking form (validation, scoring, CRM send)
   Footer.tsx
@@ -42,6 +42,6 @@ Leave the endpoint empty to run the form in preview mode, which shows the exact 
 
 ## Still to fill in
 
-- Bracketed placeholders: specialty, ventures, video link, booking link, social handles, email
+- Bracketed placeholders: video link, community link (Community.tsx), social handles
 - Client result cards (three empty slots in `Results.tsx`)
 - Results are from a simulated account (Jan 1 to Nov 17, 2026) and say so on the page

@@ -39,10 +39,10 @@ export function Nav() {
             <span>Ahmad Qteit</span>
           </a>
           <nav className="links" aria-label="Main">
-            <a href="#both">Both</a>
             <a href="#method">Method</a>
             <a href="#story">Story</a>
             <a href="#results">Results</a>
+            <a href="#community">Community</a>
             <a className="btn btn-gold" href="#apply">Book</a>
           </nav>
         </div>
