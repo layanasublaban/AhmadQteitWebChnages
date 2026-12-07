@@ -1,12 +1,14 @@
 /**
  * CRM hookup for the "Book a session" form.
  *
- * Paste the webhook URL in `endpoint` (Zapier, Make, HubSpot, or your own API).
+ * Connected to Neon: requests are saved in the `applications` table of the
+ * ahmad-qteit-website project through the `bookings` function. Swap the URL here
+ * to send them to another CRM (Zapier, Make, HubSpot, your own API) instead.
  * While it is empty the form runs in preview mode: nothing is sent, and the
  * exact payload the CRM would receive is shown on screen.
  */
 export const CRM_CONFIG = {
-  endpoint: '',
+  endpoint: 'https://br-calm-math-bh2dp4ws-bookings.compute.c-10.eu-central-1.aws.neon.tech/',
   /** score >= A -> tier A, score >= B -> tier B, otherwise tier C */
   tiers: { A: 9, B: 6 },
   /** long answers earn one extra point each */

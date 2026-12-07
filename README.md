@@ -36,8 +36,8 @@ src/assets/                    photo, logos, chart screenshots
 
 ## Connect the CRM
 
-Set `CRM_CONFIG.endpoint` in `src/app/lib/crm.ts` (Zapier, Make, HubSpot or your own API).
-While it is empty the form runs in preview mode and shows the exact JSON the CRM would receive
+Bookings are saved to Neon (project `ahmad-qteit-website`, table `applications`) through the `bookings` function; its URL is `CRM_CONFIG.endpoint` in `src/app/lib/crm.ts`.
+Leave the endpoint empty to run the form in preview mode, which shows the exact JSON instead of sending it
 (includes `score` and `tier` A/B/C).
 
 ## Still to fill in
